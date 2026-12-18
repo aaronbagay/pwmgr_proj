@@ -1,0 +1,4 @@
+argon2-cffi==25.1.0
+cryptography==50.0.1
+textual==8.2.8
+pyperclip==1.11.0
